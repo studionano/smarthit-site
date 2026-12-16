@@ -400,8 +400,8 @@
         <h3>1.10 Sports Analysis Data (when "Help improve analysis" is on)</h3>
         <ul>
             <li><strong>What we collect:</strong> After each video is processed, the analysis results computed from it: rally start/end times and shot counts, hit positions and timing, bounce points, ball speeds, player identification, singles / doubles, video length and frame rate; plus the app version, recognition model version and device model. <strong>No video, images or sound</strong>, and no Swing Analysis data (see 3.3)</li>
-            <li><strong>Purpose:</strong> To improve the accuracy of rally recognition, bounce and speed analysis, and to measure how features perform; it may later also be used to restore your analysis results on a new device</li>
-            <li><strong>Storage:</strong> Stored in Tencent CloudBase database, linked to your account, and only accessible to our developers. When used to improve our recognition algorithms, the exported data has account information removed and cannot be traced back to you</li>
+            <li><strong>Purpose:</strong> To improve the accuracy of rally recognition, bounce and speed analysis, and to measure how features perform</li>
+            <li><strong>Storage:</strong> Stored in Tencent CloudBase database and only accessible to our developers. <strong>Not linked to your account:</strong> each session has only a random ID; we do not store your account, the session ID or the exact date (the playing date is kept to the month, the upload time to the hour). We will not use this data to identify you. To prevent abuse, your account only records how many sessions were uploaded that day, not which ones</li>
             <li><strong>Required:</strong> No. On by default; you can turn it off anytime in Settings - Help improve analysis, after which nothing more is uploaded</li>
         </ul>
 
@@ -471,8 +471,8 @@
         <h3>3.2 Processing Results</h3>
         <ul>
             <li><strong>Local Storage:</strong> Rally recognition results, player identification, shot and landing analysis are stored on your device</li>
-            <li><strong>Cloud Storage:</strong> After you sign in, play records (see 1.4), usage statistics and membership usage are saved to the cloud; with "Help improve analysis" on, each session's analysis results are saved too (see 1.10). Never any video footage</li>
-            <li><strong>Your Control:</strong> Delete a day's record in Records, or delete your account to remove all cloud data</li>
+            <li><strong>Cloud Storage:</strong> After you sign in, play records (see 1.4), usage statistics and membership usage are saved to the cloud; with "Help improve analysis" on, each session's analysis results are uploaded too, not linked to your account (see 1.10). Never any video footage</li>
+            <li><strong>Your Control:</strong> Delete a day's record in Records, or delete your account to remove all cloud data linked to it</li>
         </ul>
 
         <h3>3.3 Swing Analysis (when you use this feature)</h3>
@@ -589,7 +589,8 @@
         <ul>
             <li><strong>Video Data and Swing Analysis Results:</strong> Stored entirely on your local device</li>
             <li><strong>Account Information:</strong> Stored on Tencent CloudBase servers located within China</li>
-            <li><strong>Usage Statistics, Play Records, Subscription Information, Sports Analysis Data:</strong> Stored together with account information on Tencent CloudBase servers located within China</li>
+            <li><strong>Usage Statistics, Play Records, Subscription Information:</strong> Stored together with account information on Tencent CloudBase servers located within China</li>
+            <li><strong>Sports Analysis Data:</strong> Stored on the same servers, not linked to your account (see 1.10)</li>
         </ul>
 
         <h3>5.2 Retention Period</h3>
@@ -598,7 +599,7 @@
             <li><strong>Usage Statistics:</strong> Automatically deleted after 12 months</li>
             <li><strong>Bean and Reward Records:</strong> Retained while your account exists, for reconciliation and support; deleted when you cancel your account</li>
             <li><strong>Feedback:</strong> Screenshots are kept for 60 days and diagnostics for 90 days; feedback text and status are kept while your account exists. All are deleted when you cancel your account</li>
-            <li><strong>Sports Analysis Data:</strong> Retained while your account exists; deleted when you cancel your account. Turning off "Help improve analysis" stops further uploads; to delete what was already uploaded, cancel your account</li>
+            <li><strong>Sports Analysis Data:</strong> Kept long term to improve recognition. Because it is not linked to your account, we cannot tell which data is yours: turning off "Help improve analysis" or cancelling your account stops further uploads, but data already uploaded cannot be deleted individually</li>
             <li><strong>Local Videos and Swing Analysis Results:</strong> Retained or deleted at your discretion</li>
         </ul>
 

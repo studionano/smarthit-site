@@ -400,8 +400,8 @@
         <h3>1.10 Datos de Análisis Deportivo (con "Ayudar a mejorar el análisis" activado)</h3>
         <ul>
             <li><strong>Qué recopilamos:</strong> Tras procesar cada video, los resultados del análisis calculados a partir de él: inicio y fin de cada punto y número de golpes, posición y momento de los golpes, botes, velocidades de la bola, identificación de jugadores, individuales / dobles, duración y fotogramas por segundo del video; además de la versión de la app, la versión del modelo de reconocimiento y el modelo del dispositivo. <strong>Sin video, imágenes ni sonido</strong>, y sin datos del Análisis de golpes (ver 3.3)</li>
-            <li><strong>Finalidad:</strong> Mejorar la precisión del reconocimiento de puntos, botes y velocidades, y medir el funcionamiento de las funciones; más adelante también podría usarse para recuperar tus análisis en un dispositivo nuevo</li>
-            <li><strong>Almacenamiento:</strong> En la base de datos de Tencent CloudBase, asociado a tu cuenta; solo nuestros desarrolladores pueden verlo. Cuando se usa para mejorar los algoritmos de reconocimiento, los datos exportados no incluyen información de cuenta y no pueden vincularse contigo</li>
+            <li><strong>Finalidad:</strong> Mejorar la precisión del reconocimiento de puntos, botes y velocidades, y medir el funcionamiento de las funciones</li>
+            <li><strong>Almacenamiento:</strong> En la base de datos de Tencent CloudBase; solo nuestros desarrolladores pueden verlo. <strong>No se asocia a tu cuenta:</strong> cada sesión tiene solo un identificador aleatorio; no guardamos tu cuenta, el identificador de la sesión ni la fecha exacta (la fecha de juego se guarda solo hasta el mes y la hora de subida, sin minutos). No usaremos estos datos para identificarte. Para evitar abusos, en tu cuenta solo se registra cuántas sesiones se subieron ese día, no cuáles</li>
             <li><strong>¿Es obligatorio?:</strong> No. Activado por defecto; puedes desactivarlo cuando quieras en Ajustes - Ayudar a mejorar el análisis y dejará de subirse</li>
         </ul>
 
@@ -471,8 +471,8 @@
         <h3>3.2 Resultados del Procesamiento</h3>
         <ul>
             <li><strong>Almacenamiento local:</strong> Los resultados de reconocimiento de peloteos, la identificación de jugadores y el análisis de golpes y botes se almacenan en tu dispositivo</li>
-            <li><strong>Almacenamiento en la nube:</strong> Tras iniciar sesión, los registros de juego (ver 1.4), las estadísticas de uso y el consumo de la membresía se guardan en la nube; con "Ayudar a mejorar el análisis" activado, también los resultados del análisis de cada sesión (ver 1.10). Nunca imágenes de video</li>
-            <li><strong>Tu control:</strong> Puedes borrar el registro de un día en Registros, o eliminar tu cuenta para borrar todos los datos en la nube</li>
+            <li><strong>Almacenamiento en la nube:</strong> Tras iniciar sesión, los registros de juego (ver 1.4), las estadísticas de uso y el consumo de la membresía se guardan en la nube; con "Ayudar a mejorar el análisis" activado, también se suben los resultados del análisis de cada sesión, sin asociarlos a tu cuenta (ver 1.10). Nunca imágenes de video</li>
+            <li><strong>Tu control:</strong> Puedes borrar el registro de un día en Registros, o eliminar tu cuenta para borrar todos los datos en la nube asociados a ella</li>
         </ul>
 
         <h3>3.3 Análisis de golpes (cuando usas esta función)</h3>
@@ -589,7 +589,8 @@
         <ul>
             <li><strong>Datos de video y resultados del Análisis de golpes:</strong> Almacenados completamente en tu dispositivo local</li>
             <li><strong>Información de cuenta:</strong> Almacenada en servidores Tencent CloudBase ubicados en China</li>
-            <li><strong>Estadísticas de uso, registros de juego, información de suscripción, datos de análisis deportivo:</strong> Almacenados junto con la información de cuenta en servidores Tencent CloudBase ubicados en China</li>
+            <li><strong>Estadísticas de uso, registros de juego, información de suscripción:</strong> Almacenados junto con la información de cuenta en servidores Tencent CloudBase ubicados en China</li>
+            <li><strong>Datos de análisis deportivo:</strong> Almacenados en los mismos servidores, sin asociarlos a tu cuenta (ver 1.10)</li>
         </ul>
 
         <h3>5.2 Período de Retención</h3>
@@ -598,7 +599,7 @@
             <li><strong>Estadísticas de uso:</strong> Se eliminan automáticamente después de 12 meses</li>
             <li><strong>Registros de Beans y recompensas:</strong> Se conservan mientras exista tu cuenta, para conciliación y soporte; se eliminan al cancelar tu cuenta</li>
             <li><strong>Reportes:</strong> Las capturas se conservan 60 días y el diagnóstico 90 días; el texto y el estado del reporte se conservan mientras exista tu cuenta. Todo se elimina al cancelar tu cuenta</li>
-            <li><strong>Datos de análisis deportivo:</strong> Se conservan mientras exista tu cuenta; se eliminan al cancelar tu cuenta. Desactivar "Ayudar a mejorar el análisis" detiene las subidas; para borrar lo ya subido, cancela tu cuenta</li>
+            <li><strong>Datos de análisis deportivo:</strong> Se conservan a largo plazo para mejorar el reconocimiento. Como no están asociados a tu cuenta, no podemos saber cuáles son tuyos: desactivar "Ayudar a mejorar el análisis" o cancelar tu cuenta detiene las subidas, pero lo ya subido no se puede borrar por separado</li>
             <li><strong>Videos locales y resultados del Análisis de golpes:</strong> Se conservan o eliminan a tu discreción</li>
         </ul>
 
