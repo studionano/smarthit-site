@@ -208,7 +208,7 @@
         .lang-switcher a {
             display: inline-block;
             padding: 6px 16px;
-            margin: 0 4px;
+            margin: 4px;
             border-radius: 4px;
             text-decoration: none;
             color: #2c3e50;
@@ -250,6 +250,19 @@
             table th, table td {
                 padding: 8px;
             }
+
+            table {
+                display: block;
+                overflow-x: auto;
+            }
+
+            .container {
+                overflow-wrap: break-word;
+            }
+
+            p, li {
+                text-align: left;
+            }
         }
     </style>
 </head>
@@ -259,12 +272,17 @@
             <a href="privacy-policy.html">中文</a>
             <a href="privacy-policy-en.html">English</a>
             <a href="privacy-policy-es.html" class="active">Español</a>
+            <a href="privacy-policy-ja.html">日本語</a>
+            <a href="privacy-policy-ru.html">Русский</a>
+            <a href="privacy-policy-fr.html">Français</a>
+            <a href="privacy-policy-de.html">Deutsch</a>
+            <a href="privacy-policy-pt.html">Português</a>
         </div>
 
         <h1>Política de Privacidad de SmartHit Tennis App</h1>
         
         <div class="version-info">
-            <p><strong>Versión actual:</strong> 1.4.1</p>
+            <p><strong>Versión actual:</strong> 1.4.2</p>
             <p><strong>Fecha de actualización:</strong> Diciembre 2026</p>
             <p><strong>Fecha de vigencia:</strong> Diciembre 2026</p>
         </div>
@@ -351,10 +369,11 @@
 
         <h3>1.4 Registros de Juego (al usar Registros)</h3>
         <ul>
-            <li><strong>Qué recopilamos:</strong> Fecha de juego, hora de inicio y duración de cada sesión, estado de ánimo del día, tu nota de cada sesión (hasta 200 caracteres), objetivos mensuales; en las sesiones procedentes de un video, también las estadísticas de esa sesión (golpes, peloteos, peloteo más largo, velocidad de saque, botes dentro / fuera), nunca imágenes del video</li>
+            <li><strong>Qué recopilamos:</strong> Fecha de juego, hora de inicio y duración de cada sesión, estado de ánimo del día, tu nota de cada sesión (hasta 200 caracteres), objetivos mensuales; en las sesiones procedentes de un video, también las estadísticas de esa sesión (golpes, peloteos, peloteo más largo, individuales / dobles, velocidad de saque y de golpe, botes dentro / fuera) y si marcaste la sesión para que no cuente, nunca imágenes del video</li>
             <li><strong>Propósito:</strong> Guardar y mostrar tus registros de juego y estadísticas mensuales, y recuperarlos si cambias de teléfono o reinstalas la app</li>
             <li><strong>Almacenamiento:</strong> En Tencent CloudBase, asociado a tu cuenta</li>
             <li><strong>Obligatorio:</strong> No; no se genera nada si no usas Registros</li>
+            <li><strong>Al eliminar un video:</strong> Cuando eliminas el video de una sesión, sus estadísticas se conservan por defecto en tus registros de juego. Si al eliminarla marcas "No contar esta sesión", las estadísticas también se borran de tu dispositivo y de la nube; el tiempo de juego y las notas se conservan</li>
         </ul>
 
         <h3>1.5 Datos de Salud y Entrada por Voz (requieren un permiso aparte)</h3>
@@ -473,7 +492,7 @@
         <ul>
             <li><strong>Almacenamiento local:</strong> Los resultados de reconocimiento de peloteos, la identificación de jugadores y el análisis de golpes y botes se almacenan en tu dispositivo</li>
             <li><strong>Almacenamiento en la nube:</strong> Tras iniciar sesión, los registros de juego (ver 1.4), las estadísticas de uso y el consumo de la membresía se guardan en la nube; con "Ayudar a mejorar el análisis" activado, también se suben los resultados del análisis de cada sesión, sin asociarlos a tu cuenta (ver 1.10). Nunca imágenes de video</li>
-            <li><strong>Tu control:</strong> Puedes borrar el registro de un día en Registros, o eliminar tu cuenta para borrar todos los datos en la nube asociados a ella</li>
+            <li><strong>Tu control:</strong> Puedes marcar "No contar esta sesión" al eliminar una sesión para borrar sus estadísticas, borrar el registro de un día en Registros, o eliminar tu cuenta para borrar todos los datos en la nube asociados a ella</li>
         </ul>
 
         <h3>3.3 Análisis de golpes (cuando usas esta función)</h3>
@@ -482,7 +501,7 @@
             <li><strong>Cómo se procesa:</strong> Por completo en tu dispositivo. Los videos, los puntos clave del cuerpo, las puntuaciones y los diagnósticos nunca se suben a nuestros servidores</li>
             <li><strong>Estatura:</strong> La estatura de tu perfil personal (ver 1.2) se usa para convertir a centímetros las longitudes de la imagen. Esto se hace en tu dispositivo</li>
             <li><strong>Sin identificación:</strong> Los puntos clave del cuerpo solo se usan para analizar el movimiento. No usamos reconocimiento facial ni intentamos determinar quién eres</li>
-            <li><strong>Almacenamiento local:</strong> El video, los resultados y los favoritos de cada sesión permanecen en la app hasta que elimines esa sesión o desinstales la app</li>
+            <li><strong>Almacenamiento local:</strong> El video, los resultados y los favoritos de cada sesión se guardan en la app. Al eliminar una sesión se borran el video y los favoritos, pero los resultados del análisis se conservan por defecto en tu dispositivo para calcular tu evolución a largo plazo; marca "Borrar también los datos de esta sesión" para eliminarlos también. Al desinstalar la app se borra todo lo anterior</li>
             <li><strong>Almacenamiento en la nube:</strong> Solo estadísticas de uso, como el tiempo de análisis, el número de descargas y los Beans usados (ver 1.3 y 1.7), para calcular el consumo de tu membresía. Para no cobrar dos veces el mismo golpe, también subimos un identificador generado de forma irreversible a partir del tamaño y de una parte del contenido del archivo de video; no permite reconstruir el video</li>
             <li><strong>Grabar a otras personas:</strong> Si en el video aparece otra persona (por ejemplo, un alumno o un compañero), pide antes su consentimiento; si es menor de edad, pide el de su madre, padre o tutor</li>
         </ul>
@@ -599,6 +618,7 @@
         <ul>
             <li><strong>Información de cuenta:</strong> Se conserva hasta que canceles tu cuenta</li>
             <li><strong>Estadísticas de uso:</strong> Se eliminan automáticamente después de 12 meses</li>
+            <li><strong>Registros de juego:</strong> Se conservan mientras exista tu cuenta; puedes borrarlos cuando quieras y se eliminan al cancelar tu cuenta</li>
             <li><strong>Registros de Beans y recompensas:</strong> Se conservan mientras exista tu cuenta, para conciliación y soporte; se eliminan al cancelar tu cuenta</li>
             <li><strong>Reportes:</strong> Las capturas se conservan 60 días y el diagnóstico 90 días; el texto y el estado del reporte se conservan mientras exista tu cuenta. Todo se elimina al cancelar tu cuenta</li>
             <li><strong>Datos de análisis deportivo:</strong> Se conservan a largo plazo para mejorar el reconocimiento. Como no están asociados a tu cuenta, no podemos saber cuáles son tuyos: desactivar "Ayudar a mejorar el análisis" o cancelar tu cuenta detiene las subidas, pero lo ya subido no se puede borrar por separado</li>
@@ -628,8 +648,8 @@
 
         <h3>6.2 Eliminar Datos</h3>
         <ul>
-            <li><strong>Eliminar videos locales:</strong> Mantén presionado un video dentro de la app para eliminarlo</li>
-            <li><strong>Eliminar datos de cuenta:</strong> Utiliza la función "Ajustes - Cuenta y Seguridad - Eliminar Cuenta"</li>
+            <li><strong>Eliminar videos locales:</strong> Mantén presionado un video dentro de la app para eliminarlo; al hacerlo puedes elegir si también se borran los datos de esa sesión (ver 1.4 y 3.3)</li>
+            <li><strong>Eliminar datos de cuenta:</strong> Utiliza la función "Ajustes - Gestión de cuenta - Eliminar cuenta"</li>
             <li><strong>Plazo de eliminación:</strong> Completaremos la eliminación dentro de los 15 días hábiles posteriores a recibir tu solicitud</li>
         </ul>
 
@@ -783,7 +803,7 @@
         <h2>11. Ámbito de Aplicación</h2>
 
         <h3>11.1 Ámbito Geográfico</h3>
-        <p>Esta política de privacidad se aplica a los usuarios dentro del territorio de la República Popular China (excluyendo la Región Administrativa Especial de Hong Kong, la Región Administrativa Especial de Macao y Taiwán).</p>
+        <p>Esta política de privacidad se aplica a los usuarios de todos los países y regiones donde la app está disponible.</p>
 
         <h3>11.2 Ámbito de Plataforma</h3>
         <p>Esta política de privacidad se aplica a la aplicación SmartHit Tennis para iOS.</p>

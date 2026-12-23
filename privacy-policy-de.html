@@ -1,0 +1,831 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Datenschutzerklärung der SmartHit Tennis App – Schutz deiner Privatsphäre">
+    <title>Datenschutzerklärung der SmartHit Tennis App</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", "Segoe UI", Roboto, Arial, sans-serif;
+            line-height: 1.8;
+            color: #333;
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            padding: 20px;
+            font-size: 16px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+        }
+
+        h1 {
+            color: #1a1a1a;
+            font-size: 28px;
+            margin-bottom: 20px;
+            padding-bottom: 15px;
+            border-bottom: 3px solid #27ae60;
+            text-align: center;
+        }
+
+        .version-info {
+            background: linear-gradient(135deg, #11998e 0%, #38ef7d 100%);
+            color: white;
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 30px;
+            text-align: center;
+        }
+
+        .version-info p {
+            margin: 5px 0;
+            font-size: 14px;
+        }
+
+        .version-info strong {
+            font-weight: 600;
+        }
+
+        .important-notice {
+            background: #fff3cd;
+            border-left: 4px solid #ffc107;
+            padding: 20px;
+            margin: 25px 0;
+            border-radius: 4px;
+        }
+
+        .important-notice h3 {
+            color: #856404;
+            margin-bottom: 10px;
+        }
+
+        .special-statement {
+            background: #d1ecf1;
+            border-left: 4px solid #17a2b8;
+            padding: 20px;
+            margin: 25px 0;
+            border-radius: 4px;
+        }
+
+        .special-statement h3 {
+            color: #0c5460;
+            margin-bottom: 10px;
+        }
+
+        h2 {
+            color: #2c3e50;
+            font-size: 22px;
+            margin-top: 35px;
+            margin-bottom: 15px;
+            padding-left: 10px;
+            border-left: 4px solid #27ae60;
+        }
+
+        h3 {
+            color: #34495e;
+            font-size: 18px;
+            margin-top: 25px;
+            margin-bottom: 12px;
+        }
+
+        p {
+            margin-bottom: 15px;
+            text-align: justify;
+        }
+
+        ul {
+            margin-left: 25px;
+            margin-bottom: 15px;
+        }
+
+        li {
+            margin-bottom: 10px;
+            line-height: 1.8;
+        }
+
+        strong {
+            color: #2c3e50;
+            font-weight: 600;
+        }
+
+        .privacy-item {
+            background: #f8f9fa;
+            padding: 15px;
+            margin: 15px 0;
+            border-radius: 6px;
+            border-left: 3px solid #27ae60;
+        }
+
+        .not-collect {
+            color: #e74c3c;
+            font-weight: 600;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+            background: white;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+        }
+
+        table th {
+            background: #27ae60;
+            color: white;
+            padding: 12px;
+            text-align: left;
+            font-weight: 600;
+        }
+
+        table td {
+            padding: 12px;
+            border-bottom: 1px solid #ecf0f1;
+        }
+
+        table tr:hover {
+            background: #f8f9fa;
+        }
+
+        .footer {
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 2px solid #ecf0f1;
+            text-align: center;
+            color: #7f8c8d;
+            font-size: 14px;
+        }
+
+        .contact-info {
+            background: #e8f4f8;
+            padding: 20px;
+            border-radius: 8px;
+            margin: 20px 0;
+        }
+
+        .third-party-service {
+            background: #fff;
+            border: 1px solid #dee2e6;
+            padding: 15px;
+            margin: 15px 0;
+            border-radius: 6px;
+        }
+
+        .third-party-service h4 {
+            color: #495057;
+            margin-bottom: 8px;
+        }
+
+        .highlight-green {
+            background: #d4edda;
+            color: #155724;
+            padding: 3px 8px;
+            border-radius: 3px;
+        }
+
+        .divider {
+            border: 0;
+            height: 2px;
+            background: linear-gradient(to right, transparent, #27ae60, transparent);
+            margin: 30px 0;
+        }
+
+        .lang-switcher {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .lang-switcher a {
+            display: inline-block;
+            padding: 6px 16px;
+            margin: 4px;
+            border-radius: 4px;
+            text-decoration: none;
+            color: #2c3e50;
+            background: #ecf0f1;
+            font-size: 14px;
+        }
+
+        .lang-switcher a.active {
+            background: #27ae60;
+            color: white;
+        }
+
+        @media (max-width: 768px) {
+            body {
+                padding: 10px;
+                font-size: 15px;
+            }
+            
+            .container {
+                padding: 25px 20px;
+            }
+            
+            h1 {
+                font-size: 24px;
+            }
+            
+            h2 {
+                font-size: 20px;
+            }
+            
+            h3 {
+                font-size: 17px;
+            }
+
+            table {
+                font-size: 14px;
+            }
+
+            table th, table td {
+                padding: 8px;
+            }
+
+            table {
+                display: block;
+                overflow-x: auto;
+            }
+
+            .container {
+                overflow-wrap: break-word;
+            }
+
+            p, li {
+                text-align: left;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="lang-switcher">
+            <a href="privacy-policy.html">中文</a>
+            <a href="privacy-policy-en.html">English</a>
+            <a href="privacy-policy-es.html">Español</a>
+            <a href="privacy-policy-ja.html">日本語</a>
+            <a href="privacy-policy-ru.html">Русский</a>
+            <a href="privacy-policy-fr.html">Français</a>
+            <a href="privacy-policy-de.html" class="active">Deutsch</a>
+            <a href="privacy-policy-pt.html">Português</a>
+        </div>
+
+        <h1>Datenschutzerklärung der SmartHit Tennis App</h1>
+        
+        <div class="version-info">
+            <p><strong>Aktuelle Version:</strong> 1.4.2</p>
+            <p><strong>Aktualisiert:</strong> Dezember 2026</p>
+            <p><strong>Gültig ab:</strong> Dezember 2026</p>
+        </div>
+
+        <p>Die SmartHit Tennis App (im Folgenden „wir“, „uns“ oder „SmartHit“) nimmt den Schutz deiner Privatsphäre ernst. Diese Erklärung beschreibt, wie wir deine personenbezogenen Daten erheben, verwenden, speichern und schützen.</p>
+
+        <div class="important-notice">
+            <h3>⚠️ Wichtiger Hinweis</h3>
+            <p><strong>Bitte lies diese Datenschutzerklärung sorgfältig und stelle sicher, dass du sie vollständig verstehst und ihr zustimmst, bevor du unsere Dienste nutzt.</strong></p>
+        </div>
+
+        <hr class="divider">
+
+        <div class="special-statement">
+            <h3>【Besondere Erklärung】</h3>
+            <p>Diese App hält die folgenden Datenschutzgrundsätze und Vorschriften ein:</p>
+            <ul>
+                <li>Einhaltung des Gesetzes der Volksrepublik China zum Schutz personenbezogener Daten</li>
+                <li>Einhaltung des Cybersicherheitsgesetzes der Volksrepublik China</li>
+                <li>Einhaltung des App-Tracking-Transparency-Frameworks (ATT) von Apple</li>
+                <li>Einhaltung der Apple-Vorgaben zum Datenschutzmanifest (iOS 17+)</li>
+                <li>Wir verfolgen dich nicht über Apps oder Websites hinweg</li>
+                <li>Wir verwenden deine personenbezogenen Daten nicht für Werbezwecke</li>
+            </ul>
+        </div>
+
+        <hr class="divider">
+
+        <h2>1. Welche Daten wir erheben</h2>
+
+        <h3>1.1 Kontodaten</h3>
+        <p>Um unsere Dienste bereitzustellen, müssen wir die folgenden Daten erheben:</p>
+
+        <div class="privacy-item">
+            <h4><strong>Telefonnummer</strong> (wenn du dich mit deiner Telefonnummer registrierst)</h4>
+            <ul>
+                <li><strong>Zweck:</strong> Kontoregistrierung, Identitätsprüfung, Sicherheit</li>
+                <li><strong>Speicherung:</strong> Verschlüsselt in der Datenbank von Tencent CloudBase</li>
+                <li><strong>Erforderlich:</strong> Nein (du kannst eine andere Anmeldemethode wählen)</li>
+            </ul>
+        </div>
+
+        <div class="privacy-item">
+            <h4><strong>WeChat-Anmeldedaten</strong> (wenn du dich mit WeChat anmeldest)</h4>
+            <ul>
+                <li><strong>Erhobene Daten:</strong> WeChat OpenID, Spitzname, Avatar (falls erlaubt)</li>
+                <li><strong>Zweck:</strong> Kontoerstellung, Identifizierung</li>
+                <li><strong>Speicherung:</strong> Verschlüsselt in der Datenbank von Tencent CloudBase</li>
+                <li><strong>Erforderlich:</strong> Nein (du kannst eine andere Anmeldemethode wählen)</li>
+            </ul>
+        </div>
+
+        <div class="privacy-item">
+            <h4><strong>Apple-ID-Daten</strong> (wenn du dich mit deiner Apple-ID anmeldest)</h4>
+            <ul>
+                <li><strong>Erhobene Daten:</strong> Apple-Benutzerkennung, E-Mail-Adresse (falls erlaubt)</li>
+                <li><strong>Zweck:</strong> Kontoerstellung, Identitätsprüfung</li>
+                <li><strong>Speicherung:</strong> Verschlüsselt in der Datenbank von Tencent CloudBase</li>
+                <li><strong>Erforderlich:</strong> Nein (du kannst eine andere Anmeldemethode wählen)</li>
+            </ul>
+        </div>
+
+        <h3>1.2 Profil (freiwillig)</h3>
+        <p>Für ein besseres Nutzungserlebnis kannst du freiwillig folgende Angaben machen:</p>
+        <ul>
+            <li><strong>Grunddaten:</strong> Spitzname, Geschlecht, Avatar</li>
+            <li><strong>Größe (freiwillig):</strong> Wird nur verwendet, um Längen in der Schwunganalyse in Zentimeter umzurechnen. Wenn du keine Größe angibst, dient eine für alle gleiche Standardgröße als Schätzwert. Du kannst sie jederzeit ändern oder löschen. Deine Größe wird in der Cloud-Datenbank von Tencent CloudBase gespeichert, ist mit deinem Konto verknüpft und wird für keinen anderen Zweck verwendet</li>
+            <li><strong>Tennisangaben:</strong> Schlaghand, Spielniveau, Kurzbeschreibung</li>
+            <li><strong>Zweck:</strong> Personalisierung des Dienstes, Auswertung der Trainingsdaten</li>
+            <li><strong>Erforderlich:</strong> Nein, du kannst diese Angaben weglassen</li>
+        </ul>
+
+        <h3>1.3 Geräte- und Nutzungsdaten</h3>
+        <p>Um die Leistung zu optimieren und unsere Dienste zu verbessern, erheben wir automatisch:</p>
+        <ul>
+            <li><strong>Gerätedaten:</strong> Gerätemodell, Betriebssystemversion, Gerätekennung</li>
+            <li><strong>Nutzungsstatistik:</strong> Häufigkeit der Funktionsnutzung, Dauer der Videoverarbeitung, Aufzeichnungen zu Einheiten sowie Aktionen in der App (z. B. einen Ballwechsel als Favorit markieren, auswählen, welcher Spieler du bist, die Mitgliedschaftsseite öffnen)</li>
+            <li><strong>Nutzung vor der Anmeldung:</strong> Wird mit einer zufälligen anonymen Gerätekennung verknüpft, die die App erzeugt (nicht die Werbe-ID; sie wird beim Löschen der App zurückgesetzt); nach der Anmeldung wird sie mit deinem Konto verknüpft</li>
+            <li><strong>Diagnosedaten:</strong> Absturzprotokolle, Leistungsdaten, Fehlerberichte</li>
+            <li><strong>Werbezuordnung:</strong> Wenn du die App über eine Apple-Search-Ads-Anzeige geladen hast, erhalten wir von Apples AdServices Zuordnungsdaten (Kampagne, Anzeigengruppe, Keyword, Land oder Region) und verknüpfen sie mit deinem Konto. Dabei wird die Werbe-ID (IDFA) nicht verwendet, und es ist keine Tracking-Erlaubnis nötig</li>
+            <li><strong>Zweck:</strong> App-Leistung optimieren, Nutzungserlebnis verbessern, technische Probleme beheben, Kontingente der Mitgliedschaft berechnen</li>
+            <li><strong>Verarbeitung:</strong> Die Nutzungsstatistik ist mit deinem Konto verknüpft und wird auf unseren Servern gespeichert; sie wird nicht für Werbung verwendet und weder verkauft noch an Dritte weitergegeben</li>
+        </ul>
+
+        <h3>1.4 Spielaufzeichnungen (wenn du das Tagebuch nutzt)</h3>
+        <ul>
+            <li><strong>Was wir erheben:</strong> Spieldatum, Beginn und Dauer jeder Einheit, Stimmung des Tages, deine Notiz zu jeder Einheit (bis zu 200 Zeichen), Monatsziele; bei Einheiten aus einem Video auch die Statistik dieser Einheit (Schläge, Ballwechsel, längster Ballwechsel, Einzel / Doppel, Aufschlag- und Schlagtempo, Aufsprünge im Feld / im Aus) sowie, ob du die Einheit als nicht gezählt markiert hast – niemals Videobilder</li>
+            <li><strong>Zweck:</strong> Deine Spielaufzeichnungen und Monatsstatistiken speichern und anzeigen und sie nach einem Handywechsel oder einer Neuinstallation wiederherstellen</li>
+            <li><strong>Speicherung:</strong> In Tencent CloudBase, mit deinem Konto verknüpft</li>
+            <li><strong>Erforderlich:</strong> Nein – ohne Nutzung des Tagebuchs wird nichts angelegt</li>
+            <li><strong>Nach dem Löschen eines Videos:</strong> Wenn du das Video einer Einheit löschst, bleibt ihre Statistik standardmäßig in deinen Spielaufzeichnungen erhalten. Wählst du beim Löschen „Diese Einheit nicht zählen“, wird die Statistik auch von deinem Gerät und aus der Cloud gelöscht; Spielzeit und Notizen bleiben erhalten</li>
+        </ul>
+
+        <h3>1.5 Gesundheitsdaten und Spracheingabe (gesonderte Erlaubnis erforderlich)</h3>
+        <ul>
+            <li><strong>Apple Health:</strong> Mit deiner Erlaubnis lesen wir die Herzfrequenz und Trainings vom Typ „Tennis“ (Beginn, Dauer), um Spielaufzeichnungen automatisch anzulegen und deine Herzfrequenz während des Spiels anzuzeigen. Wir lesen nur und schreiben nie in Health. <strong>Die Herzfrequenz wird nur auf deinem Gerät verwendet und niemals hochgeladen</strong>; aus Trainings erstellte Spielaufzeichnungen (Beginn, Dauer) werden wie unter 1.4 beschrieben gespeichert</li>
+            <li><strong>Spracheingabe:</strong> Wenn du im Tagebuch zum Sprechen gedrückt hältst, wandelt die in iOS integrierte Spracherkennung deine Worte in Text für deine Notiz um. Wenn das Gerät es unterstützt, erfolgt die Erkennung nur auf dem Gerät und es wird kein Ton hochgeladen; andernfalls übernimmt sie der Spracherkennungsdienst von Apple (es gilt die Datenschutzerklärung von Apple). Wir erhalten und speichern niemals Aufnahmen</li>
+            <li><strong>Deaktivieren:</strong> Du kannst den Zugriff jederzeit in iOS unter „Einstellungen - Health - Datenzugriff &amp; Geräte“ und „Einstellungen - Datenschutz &amp; Sicherheit - Spracherkennung“ widerrufen</li>
+        </ul>
+
+        <h3>1.6 Abo- und Zahlungsdaten (wenn du eine Mitgliedschaft kaufst)</h3>
+        <ul>
+            <li><strong>Zahlung:</strong> Zahlungen wickelt Apple ab; wir erhalten niemals deine Bankkarten- oder sonstigen Zahlungsdaten</li>
+            <li><strong>Was wir erheben:</strong> Transaktions-ID, gekauftes Produkt, Preis und Währung, Land oder Region des App Store, Ablaufdatum des Abos</li>
+            <li><strong>Zweck:</strong> Vorteile deiner Mitgliedschaft bestätigen, Käufe wiederherstellen, Supportanfragen bearbeiten</li>
+            <li><strong>Speicherung:</strong> In Tencent CloudBase, mit deinem Konto verknüpft</li>
+        </ul>
+
+        <h3>1.7 SmartHit Beans und Prämien (wenn du Beans, Check-ins, Aufgaben usw. nutzt)</h3>
+        <ul>
+            <li><strong>Was wir erheben:</strong> Deinen Beans-Stand und einen Eintrag für jede erhaltene oder ausgegebene Bean (Zeit, Menge und Quelle, z. B. monatliche Beans der Mitgliedschaft, Check-ins, Tagebucheinträge, Training, Verlosungen, Startaufgaben, Einladungen und Aktionen); tägliche Check-ins und abgeholte Prämien; in diesem Monat freigeschaltete Ballwechsel; die Zeitzone deines Telefons</li>
+            <li><strong>Video-ID:</strong> Damit dasselbe Video nicht doppelt berechnet oder belohnt wird, erzeugt die App auf deinem Gerät aus Aufnahmezeit und Dauer des Videos eine ID und lädt sie hoch. Die ID enthält keine Videobilder, und das Video lässt sich daraus nicht rekonstruieren</li>
+            <li><strong>Missbrauchsschutz:</strong> Damit mit einem Gerät nicht viele Konten registriert werden, um Startprämien zu erhalten, speichern wir die Gerätekennung in unumkehrbar verarbeiteter Form (den „identifier for vendor“ von iOS, nicht die Werbe-ID) sowie die Information, welche Prämien mit diesem Gerät abgeholt wurden</li>
+            <li><strong>Zweck:</strong> Beans-Stand berechnen und anzeigen, Prämien gewähren, monatliches Zurücksetzen, doppeltes Abholen und Missbrauch verhindern, Supportanfragen bearbeiten</li>
+            <li><strong>Speicherung:</strong> In Tencent CloudBase, mit deinem Konto verknüpft</li>
+        </ul>
+
+        <h3>1.8 Push-Mitteilungen (Erlaubnis erforderlich)</h3>
+        <ul>
+            <li><strong>Verwendung:</strong> Mit deiner Einwilligung senden wir über JPush Dienstmitteilungen und Aktivitätserinnerungen</li>
+            <li><strong>Was wir erheben:</strong> Eine Push-Registrierungs-ID (mit deinem Konto verknüpft); zur Zustellung der Mitteilungen erhebt das JPush SDK Gerätedaten wie Gerätemodell, Systemversion und Netzwerkstatus</li>
+            <li><strong>Deaktivieren:</strong> Du kannst Mitteilungen jederzeit in iOS unter „Einstellungen - Mitteilungen“ ausschalten</li>
+        </ul>
+
+        <h3>1.9 Meldungen, die du sendest (wenn du „Problem melden“ nutzt)</h3>
+        <ul>
+            <li><strong>Was wir erheben:</strong> Die gewählte Problemart, deine Beschreibung (bis zu 500 Zeichen), von dir hinzugefügte Screenshots (bis zu 3) und Fehlermeldungen, die du zuletzt in der App gesehen hast; App-Version, Gerätemodell, Betriebssystemversion und Sprache</li>
+            <li><strong>Diagnose (freiwillig):</strong> Wenn „Diagnose anhängen“ aktiviert ist, erhalten wir außerdem App-Protokolle, deine letzten 50 Aktionen in der App, Verarbeitungsdetails der betreffenden Einheit (Dauer, Anzahl der Ballwechsel, Verarbeitungsstatus usw., keine Videoinhalte) und den freien Speicherplatz. Telefonnummern, E-Mail-Adressen und Anmeldedaten werden vor dem Hochladen entfernt</li>
+            <li><strong>Hinweis nach Screenshots:</strong> Wenn du in der App einen Screenshot machst, fragt die App, ob du ein Problem melden möchtest, und erstellt auf deinem Gerät ein Bild des aktuellen Bildschirms. Es wird nur hochgeladen, wenn du auf „Melden“ tippst und die Meldung absendest. Die App liest deine Fotomediathek nicht aus. Du kannst dies unter „Einstellungen - Feedback nach Screenshots“ ausschalten</li>
+            <li><strong>Zweck:</strong> Probleme finden und beheben und dich unter „Meine Meldungen“ über den Stand informieren</li>
+            <li><strong>Speicherung:</strong> In Datenbank und Cloud-Speicher von Tencent CloudBase, mit deinem Konto verknüpft und nur für unsere Entwickler zugänglich</li>
+            <li><strong>Erforderlich:</strong> Nein. Solange du keine Meldung absendest, wird nichts erhoben</li>
+        </ul>
+
+        <h3>1.10 Sportanalysedaten (wenn „Analyse verbessern helfen“ aktiviert ist)</h3>
+        <ul>
+            <li><strong>Was wir erheben:</strong> Nach der Verarbeitung jedes Videos die daraus berechneten Analyseergebnisse: Beginn und Ende der Ballwechsel und Anzahl der Schläge, Position und Zeitpunkt der Schläge, Aufsprungpunkte, Ballgeschwindigkeiten, Unterscheidung der Spieler, Einzel / Doppel, Länge und Bildrate des Videos; außerdem App-Version, Version des Erkennungsmodells und Gerätemodell. <strong>Kein Video, keine Bilder, kein Ton</strong> und keine Daten der Schwunganalyse (siehe 3.3)</li>
+            <li><strong>Zweck:</strong> Die Genauigkeit der Ballwechselerkennung sowie der Aufsprung- und Tempoanalyse verbessern und die Wirkung von Funktionen messen</li>
+            <li><strong>Speicherung:</strong> In der Datenbank von Tencent CloudBase, nur für unsere Entwickler zugänglich. <strong>Nicht mit deinem Konto verknüpft:</strong> Jede Einheit hat nur eine zufällige ID; wir speichern weder dein Konto noch die ID der Einheit noch das genaue Datum (das Spieldatum nur auf den Monat, die Hochladezeit nur auf die Stunde genau). Wir verwenden diese Daten nicht, um dich zu identifizieren. Zum Schutz vor Missbrauch wird in deinem Konto nur vermerkt, wie viele Einheiten an diesem Tag hochgeladen wurden, nicht welche</li>
+            <li><strong>Erforderlich:</strong> Nein. Standardmäßig aktiviert; du kannst es jederzeit unter „Einstellungen - Analyse verbessern helfen“ ausschalten, danach wird nichts mehr hochgeladen</li>
+        </ul>
+
+        <h3>1.11 Was wir ausdrücklich nicht erheben</h3>
+        <ul style="list-style: none; margin-left: 0;">
+            <li class="not-collect">❌ Den Inhalt deiner Trainingsvideos</li>
+            <li class="not-collect">❌ Deinen Standort</li>
+            <li class="not-collect">❌ Deine Kontakte oder dein Adressbuch</li>
+            <li class="not-collect">❌ Deine Nutzungsdaten aus anderen Apps</li>
+            <li class="not-collect">❌ Deine Herzfrequenz oder andere Gesundheitsdaten (nur auf deinem Gerät verwendet, niemals auf unsere Server hochgeladen)</li>
+        </ul>
+
+        <hr class="divider">
+
+        <h2>2. Zwecke der Datenverwendung</h2>
+        <p>Wir erheben und verwenden deine personenbezogenen Daten ausschließlich für die folgenden rechtmäßigen Zwecke:</p>
+
+        <h3>2.1 Dienste bereitstellen und verbessern</h3>
+        <ul>
+            <li>Dein Konto erstellen und verwalten</li>
+            <li>Funktionen zum Schneiden und Bearbeiten von Videos bereitstellen</li>
+            <li>Deine Trainingsaufzeichnungen und Einstellungen speichern</li>
+            <li>Leistung und Genauigkeit der KI-Modelle optimieren</li>
+            <li>App-Funktionen und Nutzungserlebnis verbessern</li>
+            <li>Nachvollziehen, über welchen Werbekanal (z. B. Apple Search Ads) du die App geladen hast, um die Wirksamkeit unserer Werbung zu bewerten</li>
+            <li>Deine Spielaufzeichnungen, Monatsstatistiken und den Fortschritt deiner Ziele erstellen</li>
+            <li>Vorteile und Kontingente deiner Mitgliedschaft bestätigen</li>
+        </ul>
+
+        <h3>2.2 Sicherheit und Vorbeugung</h3>
+        <ul>
+            <li>Identität von Nutzern prüfen und Betrug verhindern</li>
+            <li>Sicherheitsbedrohungen erkennen und verhindern</li>
+            <li>Den sicheren und stabilen Betrieb unserer Dienste gewährleisten</li>
+            <li>Gesetzliche Anforderungen und Anfragen von Strafverfolgungsbehörden erfüllen</li>
+        </ul>
+
+        <h3>2.3 Kommunikation und Support</h3>
+        <ul>
+            <li>Deine Anfragen und dein Feedback beantworten</li>
+            <li>Wichtige Dienstmitteilungen und Informationen zu Updates senden</li>
+            <li>Technischen Support und Kundenservice leisten</li>
+            <li>Mit deiner Einwilligung Push-Mitteilungen senden (du kannst sie jederzeit ausschalten)</li>
+        </ul>
+
+        <h3>2.4 Wofür wir deine Daten nicht verwenden</h3>
+        <ul style="list-style: none; margin-left: 0;">
+            <li class="not-collect">❌ Personalisierte Werbung oder Werbung Dritter</li>
+            <li class="not-collect">❌ Verkauf oder Vermietung an Dritte</li>
+            <li class="not-collect">❌ Tracking über Apps oder Websites hinweg</li>
+            <li class="not-collect">❌ Zwecke, die nichts mit unseren Diensten zu tun haben</li>
+        </ul>
+
+        <hr class="divider">
+
+        <h2>3. Verarbeitung auf dem Gerät (zentrales Merkmal)</h2>
+
+        <h3>3.1 Lokale Verarbeitung von Videodaten</h3>
+        <p class="highlight-green">Dies ist unsere wichtigste Maßnahme zum Schutz deiner Privatsphäre:</p>
+        <ul>
+            <li><strong>Speicherort:</strong> Alle Trainingsvideos werden ausschließlich lokal auf deinem Gerät gespeichert</li>
+            <li><strong>Verarbeitung:</strong> KI-Erkennung und Schnitt erfolgen auf der GPU deines Geräts</li>
+            <li><strong>Datenschutzgarantie:</strong> Videoinhalte werden niemals auf einen Server hochgeladen</li>
+            <li><strong>Deine Kontrolle:</strong> Du kannst lokale Videodateien jederzeit löschen</li>
+        </ul>
+
+        <h3>3.2 Verarbeitungsergebnisse</h3>
+        <ul>
+            <li><strong>Lokale Speicherung:</strong> Ergebnisse der Ballwechselerkennung, der Spielerunterscheidung sowie der Schlag- und Aufsprunganalyse werden auf deinem Gerät gespeichert</li>
+            <li><strong>Speicherung in der Cloud:</strong> Nach der Anmeldung werden Spielaufzeichnungen (siehe 1.4), Nutzungsstatistik und Verbrauch der Mitgliedschaft in der Cloud gespeichert; ist „Analyse verbessern helfen“ aktiviert, werden auch die Analyseergebnisse jeder Einheit hochgeladen, ohne Verknüpfung mit deinem Konto (siehe 1.10). Niemals Videobilder</li>
+            <li><strong>Deine Kontrolle:</strong> Wähle beim Löschen einer Einheit „Diese Einheit nicht zählen“, um ihre Statistik zu entfernen, lösche die Aufzeichnung eines Tages im Tagebuch oder lösche dein Konto, um alle damit verknüpften Cloud-Daten zu entfernen</li>
+        </ul>
+
+        <h3>3.3 Schwunganalyse (wenn du diese Funktion nutzt)</h3>
+        <ul>
+            <li><strong>Was verarbeitet wird:</strong> In den Übungsvideos, die du importierst oder aufnimmst, erkennen wir die Körperpunkte der abgebildeten Person (z. B. Schultern, Ellbogen, Hüften und Knie) sowie die Position von Schläger und Ball, um Schwungbewertung, Diagnose und Verbesserungstipps zu berechnen</li>
+            <li><strong>Wie verarbeitet wird:</strong> Vollständig auf deinem Gerät. Videos, Körperpunkte, Bewertungen und Diagnosen werden niemals auf unsere Server hochgeladen</li>
+            <li><strong>Größe:</strong> Mit der Größe aus deinem Profil (siehe 1.2) werden Längen im Bild in Zentimeter umgerechnet. Das geschieht auf deinem Gerät</li>
+            <li><strong>Keine Identifizierung:</strong> Körperpunkte werden nur zur Bewegungsanalyse verwendet. Wir nutzen keine Gesichtserkennung und versuchen nicht festzustellen, wer du bist</li>
+            <li><strong>Lokale Speicherung:</strong> Video, Analyseergebnisse und Favoriten jeder Einheit werden in der App gespeichert. Wenn du eine Einheit löschst, werden Video und Favoriten gelöscht, während die Analyseergebnisse standardmäßig auf deinem Gerät bleiben, um deine langfristige Entwicklung zu berechnen; wähle „Auch die Daten dieser Einheit löschen“, um sie ebenfalls zu löschen. Beim Löschen der App wird alles oben Genannte entfernt</li>
+            <li><strong>Speicherung in der Cloud:</strong> Nur Nutzungsstatistiken wie Analysezeit, Anzahl der Downloads und ausgegebene Beans (siehe 1.3 und 1.7), um den Verbrauch deiner Mitgliedschaft zu berechnen. Damit derselbe Schlag nicht doppelt berechnet wird, laden wir außerdem eine Kennung hoch, die unumkehrbar aus der Größe und einem Teil des Inhalts der Videodatei erzeugt wird; das Video lässt sich daraus nicht rekonstruieren</li>
+            <li><strong>Andere Personen filmen:</strong> Wenn im Video eine andere Person zu sehen ist (z. B. ein Schüler oder Tennispartner), hole bitte vorher ihre Einwilligung ein; ist sie minderjährig, die Einwilligung eines Elternteils oder Erziehungsberechtigten</li>
+        </ul>
+
+
+        <hr class="divider">
+
+        <h2>4. Weitergabe und Offenlegung von Daten</h2>
+
+        <h3>4.1 Wir geben deine personenbezogenen Daten nicht von uns aus weiter</h3>
+        <p>Wir geben deine personenbezogenen Daten nicht an Dritte weiter, außer in den folgenden Fällen:</p>
+        <ul>
+            <li>Mit deiner ausdrücklichen Einwilligung</li>
+            <li>Wenn Gesetze und Vorschriften es verlangen</li>
+            <li>Wenn Justiz- oder Regierungsbehörden es rechtmäßig verlangen</li>
+            <li>Zum Schutz unserer berechtigten Rechte und Interessen oder derer anderer</li>
+        </ul>
+
+        <h3>4.2 Dienste von Drittanbietern</h3>
+        <p>Wir nutzen die folgenden Dienste von Drittanbietern, die Zugriff auf einen Teil deiner Daten haben können:</p>
+
+        <div class="third-party-service">
+            <h4>SMS-Dienst von Tencent Cloud</h4>
+            <ul>
+                <li><strong>Zweck:</strong> Versand von Bestätigungscodes per SMS</li>
+                <li><strong>Geteilte Daten:</strong> Telefonnummer, Bestätigungscode</li>
+                <li><strong>Datenschutzerklärung:</strong> <a href="https://cloud.tencent.com/document/product/301/11470" target="_blank">https://cloud.tencent.com/document/product/301/11470</a></li>
+            </ul>
+        </div>
+
+        <div class="third-party-service">
+            <h4>WeChat Open Platform</h4>
+            <ul>
+                <li><strong>Zweck:</strong> Anmeldung mit WeChat</li>
+                <li><strong>Geteilte Daten:</strong> WeChat-Autorisierungsdaten (OpenID)</li>
+                <li><strong>Datenschutzerklärung:</strong> <a href="https://weixin.qq.com/cgi-bin/readtemplate?lang=zh_CN&t=weixin_agreement&s=privacy" target="_blank">WeChat-Datenschutzerklärung</a></li>
+            </ul>
+        </div>
+
+        <div class="third-party-service">
+            <h4>Tencent CloudBase</h4>
+            <ul>
+                <li><strong>Zweck:</strong> Speicherung von Kontodaten und Nutzerdaten</li>
+                <li><strong>Geteilte Daten:</strong> Kontodaten, Profil, Spielaufzeichnungen, Nutzungsstatistik, Abodaten, Sportanalysedaten (siehe 1.10)</li>
+                <li><strong>Datenschutzerklärung:</strong> <a href="https://cloud.tencent.com/document/product/301/11470" target="_blank">https://cloud.tencent.com/document/product/301/11470</a></li>
+            </ul>
+        </div>
+
+        <div class="third-party-service">
+            <h4>Mit Apple anmelden</h4>
+            <ul>
+                <li><strong>Zweck:</strong> Anmeldung mit Apple-ID</li>
+                <li><strong>Geteilte Daten:</strong> Apple-Benutzerkennung, E-Mail-Adresse (falls erlaubt)</li>
+                <li><strong>Datenschutzerklärung:</strong> <a href="https://www.apple.com/legal/privacy/" target="_blank">https://www.apple.com/legal/privacy/</a></li>
+            </ul>
+        </div>
+
+        <div class="third-party-service">
+            <h4>Apple-Werbezuordnung (AdServices)</h4>
+            <ul>
+                <li><strong>Zweck:</strong> Feststellen, ob du die App über Apple Search Ads geladen hast, um die Wirksamkeit der Werbung zu bewerten</li>
+                <li><strong>Geteilte Daten:</strong> Ein von deinem Gerät erzeugtes Zuordnungstoken (enthält keine Angaben zu deiner Identität wie Name oder Telefonnummer)</li>
+                <li><strong>Datenschutzerklärung:</strong> <a href="https://www.apple.com/legal/privacy/" target="_blank">https://www.apple.com/legal/privacy/</a></li>
+            </ul>
+        </div>
+
+        <div class="third-party-service">
+            <h4>JPush (Push-Dienst)</h4>
+            <ul>
+                <li><strong>Zweck:</strong> Versand von Push-Mitteilungen</li>
+                <li><strong>Geteilte Daten:</strong> Push-Registrierungs-ID, Gerätemodell, Systemversion, Netzwerkstatus</li>
+                <li><strong>Datenschutzerklärung:</strong> <a href="https://www.jiguang.cn/license/privacy" target="_blank">https://www.jiguang.cn/license/privacy</a></li>
+            </ul>
+        </div>
+
+        <div class="third-party-service">
+            <h4>Apple-Spracherkennung</h4>
+            <ul>
+                <li><strong>Zweck:</strong> Umwandlung der Spracheingabe in Text, wenn die Erkennung auf dem Gerät nicht verfügbar ist</li>
+                <li><strong>Geteilte Daten:</strong> Deine Sprachaufnahme (von iOS direkt an Apple gesendet; wir erhalten sie nie)</li>
+                <li><strong>Datenschutzerklärung:</strong> <a href="https://www.apple.com/legal/privacy/" target="_blank">https://www.apple.com/legal/privacy/</a></li>
+            </ul>
+        </div>
+
+        <div class="third-party-service">
+            <h4>In-App-Käufe im Apple App Store</h4>
+            <ul>
+                <li><strong>Zweck:</strong> Abwicklung der Zahlungen für Mitgliedschaften und Prüfung von Käufen</li>
+                <li><strong>Geteilte Daten:</strong> Transaktionsdaten (Transaktions-ID, gekauftes Produkt)</li>
+                <li><strong>Datenschutzerklärung:</strong> <a href="https://www.apple.com/legal/privacy/" target="_blank">https://www.apple.com/legal/privacy/</a></li>
+            </ul>
+        </div>
+
+        <h3>4.3 Datensicherheit bei Drittanbietern</h3>
+        <ul>
+            <li>Alle Dienste von Drittanbietern wurden einer Sicherheitsbewertung unterzogen</li>
+            <li>Es werden nur die notwendigen Authentifizierungsdaten übertragen</li>
+            <li>Die eigentlichen Videodaten werden immer lokal verarbeitet und niemals an Dritte übertragen</li>
+        </ul>
+
+        <hr class="divider">
+
+        <h2>5. Speicherung und Schutz der Daten</h2>
+
+        <h3>5.1 Speicherort</h3>
+        <ul>
+            <li><strong>Videodaten und Ergebnisse der Schwunganalyse:</strong> Ausschließlich lokal auf deinem Gerät</li>
+            <li><strong>Kontodaten:</strong> Auf Servern von Tencent CloudBase in China</li>
+            <li><strong>Nutzungsstatistik, Spielaufzeichnungen, Abodaten:</strong> Zusammen mit den Kontodaten auf Servern von Tencent CloudBase in China</li>
+            <li><strong>Sportanalysedaten:</strong> Auf denselben Servern, nicht mit deinem Konto verknüpft (siehe 1.10)</li>
+        </ul>
+
+        <h3>5.2 Speicherdauer</h3>
+        <ul>
+            <li><strong>Kontodaten:</strong> Bis du dein Konto löschst</li>
+            <li><strong>Nutzungsstatistik:</strong> Wird nach 12 Monaten automatisch gelöscht</li>
+            <li><strong>Spielaufzeichnungen:</strong> Solange dein Konto besteht; du kannst sie jederzeit löschen, und beim Löschen deines Kontos werden sie mitgelöscht</li>
+            <li><strong>Aufzeichnungen zu Beans und Prämien:</strong> Solange dein Konto besteht, für Abgleich und Support; beim Löschen deines Kontos werden sie gelöscht</li>
+            <li><strong>Meldungen:</strong> Screenshots werden 60 Tage und Diagnosedaten 90 Tage aufbewahrt; Text und Status der Meldung, solange dein Konto besteht. Beim Löschen deines Kontos wird alles gelöscht</li>
+            <li><strong>Sportanalysedaten:</strong> Werden langfristig aufbewahrt, um die Erkennung zu verbessern. Da sie nicht mit deinem Konto verknüpft sind, können wir nicht feststellen, welche Daten von dir stammen: Wenn du „Analyse verbessern helfen“ ausschaltest oder dein Konto löschst, wird nichts mehr hochgeladen, aber bereits hochgeladene Daten können nicht einzeln gelöscht werden</li>
+            <li><strong>Lokale Videos und Ergebnisse der Schwunganalyse:</strong> Du entscheidest, ob du sie behältst oder löschst</li>
+        </ul>
+
+        <h3>5.3 Sicherheitsmaßnahmen</h3>
+        <p>Zum Schutz deiner Daten setzen wir folgende Sicherheitsmaßnahmen ein:</p>
+        <ul>
+            <li><strong>Verschlüsselte Übertragung:</strong> Daten werden mit HTTPS/TLS verschlüsselt übertragen</li>
+            <li><strong>Verschlüsselte Speicherung:</strong> Sensible Daten werden verschlüsselt gespeichert</li>
+            <li><strong>Zugriffskontrolle:</strong> Der Zugriff von Mitarbeitenden ist streng beschränkt</li>
+            <li><strong>Sicherheitsprüfungen:</strong> Regelmäßige Sicherheitsbewertungen und -prüfungen</li>
+            <li><strong>Lokale Verarbeitung:</strong> Videodaten verlassen dein Gerät nie, wodurch das Risiko eines Datenlecks grundsätzlich vermieden wird</li>
+        </ul>
+
+        <hr class="divider">
+
+        <h2>6. Deine Rechte</h2>
+        <p>Nach den geltenden Gesetzen und Vorschriften hast du in Bezug auf deine personenbezogenen Daten folgende Rechte:</p>
+
+        <h3>6.1 Einsehen und ändern</h3>
+        <ul>
+            <li>Du kannst deine Daten jederzeit auf der Seite „Profil“ einsehen und bearbeiten</li>
+            <li>Du kannst Spitzname, Avatar, Geschlecht, Größe und weitere persönliche Angaben ändern; deine Größe kannst du auch löschen</li>
+        </ul>
+
+        <h3>6.2 Daten löschen</h3>
+        <ul>
+            <li><strong>Lokale Videos löschen:</strong> Halte ein Video in der App gedrückt, um es zu löschen; dabei kannst du wählen, ob auch die Daten dieser Einheit gelöscht werden (siehe 1.4 und 3.3)</li>
+            <li><strong>Kontodaten löschen:</strong> Über „Einstellungen - Kontoverwaltung - Konto löschen“</li>
+            <li><strong>Löschfrist:</strong> Wir schließen die Löschung innerhalb von 15 Werktagen nach Eingang deiner Anfrage ab</li>
+        </ul>
+
+        <h3>6.3 Einwilligung widerrufen</h3>
+        <ul>
+            <li>Du kannst App-Berechtigungen jederzeit in den Systemeinstellungen deines Geräts ausschalten</li>
+            <li>Ohne Berechtigungen funktionieren manche Funktionen möglicherweise nicht wie vorgesehen</li>
+        </ul>
+
+        <h3>6.4 Beschwerden und Hinweise</h3>
+        <ul>
+            <li>Wenn du der Meinung bist, dass deine Rechte an deinen personenbezogenen Daten verletzt wurden, kannst du uns wie folgt kontaktieren</li>
+            <li><strong>E-Mail:</strong> info@smarthitlab.com</li>
+            <li>Wir beantworten deine Anfrage innerhalb von 15 Werktagen</li>
+        </ul>
+
+        <h3>6.5 Konto löschen</h3>
+        <ul>
+            <li>Du kannst jederzeit die Löschung deines Kontos beantragen</li>
+            <li>Nach der Löschung werden wir deine personenbezogenen Daten löschen oder anonymisieren</li>
+            <li>Ausnahme: Damit Konten nicht gelöscht und neu registriert werden, um Startprämien erneut zu erhalten, bleibt die Aufzeichnung darüber erhalten, welche Prämien ein Gerät abgeholt hat (sie enthält nur die unumkehrbar verarbeitete Gerätekennung); die Verknüpfung mit deinem Konto wird jedoch entfernt</li>
+            <li>Sichere vor der Löschung alle Daten, die du behalten möchtest</li>
+        </ul>
+
+        <hr class="divider">
+
+        <h2>7. Verwendung von Berechtigungen</h2>
+        <p>Diese App benötigt die folgenden Geräteberechtigungen:</p>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Berechtigung</th>
+                    <th>Zweck</th>
+                    <th>Zeitpunkt der Abfrage</th>
+                    <th>Erforderlich</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><strong>Kamera</strong></td>
+                    <td>Tennis-Trainingsvideos aufnehmen; Live-Aufnahme in der Schwunganalyse</td>
+                    <td>Beim Tippen auf die Aufnahmetaste</td>
+                    <td>Ja</td>
+                </tr>
+                <tr>
+                    <td><strong>Mikrofon</strong></td>
+                    <td>Ton der Videos aufnehmen; Spracheingabe für Notizen im Tagebuch</td>
+                    <td>Beim Tippen auf die Aufnahmetaste; beim ersten Gedrückthalten zum Sprechen</td>
+                    <td>Ja, für Aufnahmen</td>
+                </tr>
+                <tr>
+                    <td><strong>Zugriff auf Fotos</strong></td>
+                    <td>Vorhandene Videos auswählen und analysieren</td>
+                    <td>Beim Auswählen eines Videos</td>
+                    <td>Ja</td>
+                </tr>
+                <tr>
+                    <td><strong>Sichern in Fotos</strong></td>
+                    <td>Verarbeitete Videos sichern</td>
+                    <td>Beim Sichern eines Videos</td>
+                    <td>Ja</td>
+                </tr>
+                <tr>
+                    <td><strong>Netzwerk</strong></td>
+                    <td>Prüfung der Kontoanmeldung, Datensynchronisierung</td>
+                    <td>Bei Anmeldung oder Synchronisierung</td>
+                    <td>Ja</td>
+                </tr>
+                <tr>
+                    <td><strong>Spracherkennung</strong></td>
+                    <td>Spracheingabe in Text umwandeln</td>
+                    <td>Beim ersten Gedrückthalten zum Sprechen</td>
+                    <td>Nein</td>
+                </tr>
+                <tr>
+                    <td><strong>Health (nur Lesen)</strong></td>
+                    <td>Tennistrainings und Herzfrequenz lesen, um Spielaufzeichnungen zu erstellen und die Herzfrequenz anzuzeigen</td>
+                    <td>Beim Einschalten der Health-Synchronisierung im Tagebuch</td>
+                    <td>Nein</td>
+                </tr>
+                <tr>
+                    <td><strong>Mitteilungen</strong></td>
+                    <td>Dienstmitteilungen und Aktivitätserinnerungen senden</td>
+                    <td>Du entscheidest nach einem Hinweis in der App</td>
+                    <td>Nein</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <p><strong>Berechtigungen verwalten:</strong> Du kannst diese Berechtigungen jederzeit in den iOS-Systemeinstellungen ein- oder ausschalten. Ohne sie funktionieren die zugehörigen Funktionen möglicherweise nicht richtig, deine vorhandenen Daten bleiben aber unberührt.</p>
+
+        <hr class="divider">
+
+        <h2>8. Schutz von Minderjährigen</h2>
+
+        <h3>8.1 Altersbeschränkungen</h3>
+        <ul>
+            <li>Diese App ist für Nutzer ab 4 Jahren geeignet</li>
+            <li>Wenn du unter 18 Jahre alt bist, lies diese Erklärung bitte gemeinsam mit einem Erziehungsberechtigten</li>
+            <li>Minderjährige sollten vor der Nutzung dieses Dienstes die Einwilligung eines Erziehungsberechtigten einholen</li>
+        </ul>
+
+        <h3>8.2 Hinweis für Erziehungsberechtigte</h3>
+        <ul>
+            <li>Wir empfehlen Erziehungsberechtigten, Minderjährige bei der Nutzung dieser App anzuleiten</li>
+            <li>Wenn du feststellst, dass wir ohne Einwilligung eines Erziehungsberechtigten personenbezogene Daten eines Minderjährigen erhoben haben, kontaktiere uns bitte umgehend</li>
+            <li>Wir löschen die betreffenden Daten sofort</li>
+        </ul>
+
+        <hr class="divider">
+
+        <h2>9. Änderungen dieser Datenschutzerklärung</h2>
+
+        <h3>9.1 Benachrichtigung über Änderungen</h3>
+        <ul>
+            <li>Wir können diese Datenschutzerklärung von Zeit zu Zeit aktualisieren</li>
+            <li>Über wesentliche Änderungen informieren wir dich durch Mitteilungen in der App, Pop-ups oder auf anderem Weg</li>
+            <li>Die aktualisierte Erklärung gilt sofort ab Veröffentlichung</li>
+        </ul>
+
+        <h3>9.2 Was als wesentliche Änderung gilt</h3>
+        <p>Folgendes gilt als wesentliche Änderung:</p>
+        <ul>
+            <li>Wesentliche Änderungen unseres Dienstmodells</li>
+            <li>Wesentliche Änderungen bei der Erhebung, Verwendung oder Speicherung personenbezogener Daten</li>
+            <li>Wesentliche Änderungen deiner Rechte und ihrer Ausübung</li>
+            <li>Änderungen unserer Kontaktdaten und Beschwerdewege</li>
+        </ul>
+
+        <h3>9.3 Weitere Nutzung gilt als Zustimmung</h3>
+        <ul>
+            <li>Wenn du den Dienst nach einer Aktualisierung weiter nutzt, stimmst du der aktualisierten Erklärung zu</li>
+            <li>Wenn du der aktualisierten Erklärung nicht zustimmst, kannst du die Nutzung beenden und dein Konto löschen</li>
+        </ul>
+
+        <hr class="divider">
+
+        <h2>10. Kontakt</h2>
+        <div class="contact-info">
+            <p>Bei Fragen, Anmerkungen oder Vorschlägen zu dieser Datenschutzerklärung erreichst du uns wie folgt:</p>
+            <ul>
+                <li><strong>E-Mail:</strong> info@smarthitlab.com</li>
+                <li><strong>In der App:</strong> Einstellungen - Hilfe &amp; Feedback - Kontakt</li>
+            </ul>
+            <p>Wir beantworten deine Anfrage innerhalb von <strong>15 Werktagen</strong> nach Eingang deiner Nachricht.</p>
+        </div>
+
+        <hr class="divider">
+
+        <h2>11. Geltungsbereich</h2>
+
+        <h3>11.1 Räumlicher Geltungsbereich</h3>
+        <p>Diese Datenschutzerklärung gilt für Nutzer in allen Ländern und Regionen, in denen die App verfügbar ist.</p>
+
+        <h3>11.2 Plattform</h3>
+        <p>Diese Datenschutzerklärung gilt für die iOS-App SmartHit Tennis.</p>
+
+        <hr class="divider">
+
+        <div class="important-notice">
+            <h3>【Letzte Aktualisierung】</h3>
+            <p>Diese Datenschutzerklärung wurde zuletzt im <strong>Dezember 2026</strong> aktualisiert.</p>
+            <p style="margin-top: 10px;">Danke, dass du SmartHit Tennis vertraust und nutzt! Wir setzen uns für den Schutz deiner Privatsphäre ein.</p>
+        </div>
+
+        <hr class="divider">
+
+        <div class="footer">
+            <p><strong>Angaben zum Entwickler:</strong></p>
+            <ul style="list-style: none; margin: 10px 0;">
+                <li><strong>Name:</strong> SmartHit Lab</li>
+                <li><strong>E-Mail:</strong> info@smarthitlab.com</li>
+            </ul>
+            <p style="margin-top: 20px;">&copy; 2026 SmartHit Lab - SmartHit Tennis</p>
+        </div>
+    </div>
+</body>
+</html>
